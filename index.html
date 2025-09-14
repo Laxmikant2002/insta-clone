@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="main">
+        <section id="sidebar">
+            <div class="logo">
+                <h2>Instagram</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-search"></i>
+                    <span>Search</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-compass"></i>
+                    <span>Explore</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Reels</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-comment"></i>
+                    <span>Messages</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-heart"></i>
+                    <span>Notifications</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-plus-square"></i>
+                    <span>Create</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <img src="assets/profiles/current-user.jpg" alt="Profile" class="profile-pic">
+                    <span>Profile</span>
+                </a>
+            </nav>
+        </section>
+        
+        <section id="main-scrollable-container">
+            <div class="main-content">
+                
+                <div class="stories-container">
+                    <div class="story">
+                        <img src="assets/stories/story1.jpg" alt="Story">
+                        <span>Your story</span>
+                    </div>
+                    <div class="story">
+                        <img src="assets/stories/story2.jpg" alt="Story">
+                        <span>john_doe</span>
+                    </div>
+                    <div class="story">
+                        <img src="assets/stories/story3.jpg" alt="Story">
+                        <span>jane_smith</span>
+                    </div>
+                    <div class="story">
+                        <img src="assets/stories/story4.jpg" alt="Story">
+                        <span>mike_wilson</span>
+                    </div>
+                    <div class="story">
+                        <img src="assets/stories/story5.jpg" alt="Story">
+                        <span>emma_brown</span>
+                    </div>
+                </div>
+
+                
+                <div class="posts-container">
+                    
+                    <div class="post">
+                        <div class="post-header">
+                            <img src="assets/profiles/john-doe.jpg" alt="User" class="user-avatar">
+                            <div class="user-info">
+                                <span class="username">john_doe</span>
+                                <span class="location">New York, NY</span>
+                            </div>
+                            <i class="fas fa-ellipsis-h more-options"></i>
+                        </div>
+                        <div class="post-image">
+                            <img src="assets/posts/mountain-sunset.jpg" alt="Post">
+                        </div>
+                        <div class="post-actions">
+                            <div class="action-buttons">
+                                <i class="far fa-heart like-btn"></i>
+                                <i class="far fa-comment comment-btn"></i>
+                                <i class="far fa-paper-plane share-btn"></i>
+                            </div>
+                            <i class="far fa-bookmark save-btn"></i>
+                        </div>
+                        <div class="post-info">
+                            <span class="likes">1,234 likes</span>
+                            <div class="caption">
+                                <span class="username">john_doe</span>
+                                <span class="caption-text">Beautiful sunset in the mountains! 🌅 #nature #photography</span>
+                            </div>
+                            <span class="view-comments">View all 42 comments</span>
+                            <span class="post-time">2 hours ago</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="post">
+                        <div class="post-header">
+                            <img src="assets/profiles/jane-smith.jpg" alt="User" class="user-avatar">
+                            <div class="user-info">
+                                <span class="username">jane_smith</span>
+                                <span class="location">Paris, France</span>
+                            </div>
+                            <i class="fas fa-ellipsis-h more-options"></i>
+                        </div>
+                        <div class="post-image">
+                            <img src="assets/posts/paris-street.jpg" alt="Post">
+                        </div>
+                        <div class="post-actions">
+                            <div class="action-buttons">
+                                <i class="fas fa-heart like-btn liked"></i>
+                                <i class="far fa-comment comment-btn"></i>
+                                <i class="far fa-paper-plane share-btn"></i>
+                            </div>
+                            <i class="far fa-bookmark save-btn"></i>
+                        </div>
+                        <div class="post-info">
+                            <span class="likes">2,891 likes</span>
+                            <div class="caption">
+                                <span class="username">jane_smith</span>
+                                <span class="caption-text">Exploring the beautiful streets of Paris ✨ #travel #paris</span>
+                            </div>
+                            <span class="view-comments">View all 156 comments</span>
+                            <span class="post-time">5 hours ago</span>
+                        </div>
+                    </div>
+
+                    
+                    <div class="post">
+                        <div class="post-header">
+                            <img src="assets/profiles/mike-wilson.jpg" alt="User" class="user-avatar">
+                            <div class="user-info">
+                                <span class="username">mike_wilson</span>
+                                <span class="location">San Francisco, CA</span>
+                            </div>
+                            <i class="fas fa-ellipsis-h more-options"></i>
+                        </div>
+                        <div class="post-image">
+                            <img src="assets/posts/breakfast-food.jpg" alt="Post">
+                        </div>
+                        <div class="post-actions">
+                            <div class="action-buttons">
+                                <i class="far fa-heart like-btn"></i>
+                                <i class="far fa-comment comment-btn"></i>
+                                <i class="far fa-paper-plane share-btn"></i>
+                            </div>
+                            <i class="far fa-bookmark save-btn"></i>
+                        </div>
+                        <div class="post-info">
+                            <span class="likes">945 likes</span>
+                            <div class="caption">
+                                <span class="username">mike_wilson</span>
+                                <span class="caption-text">Breakfast is ready! 🍳 #food #cooking</span>
+                            </div>
+                            <span class="view-comments">View all 28 comments</span>
+                            <span class="post-time">1 day ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <footer class="main-feed-footer">
+                    <div class="footer-links-main">
+                        <a href="#">Meta</a>
+                        <a href="#">About</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Jobs</a>
+                        <a href="#">Help</a>
+                        <a href="#">API</a>
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Locations</a>
+                        <a href="#">Instagram Lite</a>
+                        <a href="#">Meta AI</a>
+                        <a href="#">Meta AI Articles</a>
+                        <a href="#">Threads</a>
+                        <a href="#">Contact Uploading & Non-Users</a>
+                        <a href="#">Meta Verified</a>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="language-selector">
+                            <select>
+                                <option value="en">English</option>
+                                <option value="hi">हिन्दी</option>
+                                <option value="mr">मराठी</option>
+                                <option value="es">Español</option>
+                                <option value="fr">Français</option>
+                            </select>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="copyright-main">
+                            © 2025 Instagram from Meta
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </section>
+
+        
+        <section id="right-sidebar">
+            <div class="user-profile-section">
+                <div class="current-user">
+                    <img src="assets/profiles/current-user.jpg" alt="Current User" class="current-user-avatar">
+                    <div class="current-user-info">
+                        <span class="current-username">laxmikant</span>
+                        <span class="current-fullname">Laxmikant Shinde</span>
+                    </div>
+                    <button class="switch-btn">Switch</button>
+                </div>
+            </div>
+
+            <div class="suggestions-section">
+                <div class="suggestions-header">
+                    <span class="suggestions-title">Suggested for you</span>
+                    <a href="#" class="see-all">See All</a>
+                </div>
+                
+                <div class="suggestion-item">
+                    <img src="assets/profiles/sayed-mahi.jpg" alt="User" class="suggestion-avatar">
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">sayed_mahi06</span>
+                        <span class="suggestion-reason">Followed by mehare_pratiksha...</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="suggestion-item">
+                    <img src="assets/profiles/bhadanen-rutuja.jpg" alt="User" class="suggestion-avatar">
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">bhadanenrutuja02</span>
+                        <span class="suggestion-reason">Followed by rode_aish07</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="suggestion-item">
+                    <img src="assets/profiles/dhan-nut.jpg" alt="User" class="suggestion-avatar">
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">dhan.nut43</span>
+                        <span class="suggestion-reason">Followed by mb_80807</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="suggestion-item">
+                    <img src="assets/profiles/anagha-chandole.jpg" alt="User" class="suggestion-avatar">
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">anaghachandole16</span>
+                        <span class="suggestion-reason">Followed by _kankkkk.03 • 18...</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="suggestion-item">
+                    <img src="assets/profiles/dreaminverses.jpg" alt="User" class="suggestion-avatar">
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">dreaminverses_</span>
+                        <span class="suggestion-reason">Followed by aman.jha_24 • 11...</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <div class="footer-links">
+                    <a href="#">About</a> · <a href="#">Help</a> · <a href="#">Press</a> · <a href="#">API</a> · <a href="#">Jobs</a> · <a href="#">Privacy</a> · <a href="#">Terms</a> · 
+                    <a href="#">Locations</a> · <a href="#">Language</a> · <a href="#">Meta Verified</a>
+                </div>
+                <div class="copyright">
+                    © 2025 INSTAGRAM FROM META
+                </div>
+            </div>
+
+            <!-- Messages floating button -->
+            <div class="messages-float">
+                <div class="messages-button">
+                    <i class="fas fa-comment"></i>
+                    <span>Messages</span>
+                </div>
+                <div class="message-avatars">
+                    <img src="assets/profiles/sayed-mahi.jpg" alt="User">
+                    <img src="assets/profiles/john-doe.jpg" alt="User">
+                    <img src="assets/profiles/jane-smith.jpg" alt="User">
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
